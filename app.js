@@ -8,7 +8,7 @@ function compartir() {
 
 function compartirEnRedSocial(red) {
     const url = encodeURIComponent(window.location.href);
-    const txt = encodeURIComponent('Conecta con Luis Arturo Munguía Valdés, CEO de HMV Soluciones');
+    const txt = encodeURIComponent('Conecta con Jesus Alberto Hernández Plata, CSO de HMV Soluciones');
     const urls = {
         facebook:  `https://www.facebook.com/sharer/sharer.php?u=${url}`,
         linkedin:  `https://www.linkedin.com/sharing/share-offsite/?url=${url}`,
@@ -23,8 +23,8 @@ function compartirEnRedSocial(red) {
 function compartirPorCorreo() {
     const url = window.location.href;
     window.location.href =
-        `mailto:?subject=Tarjeta de Contacto — CEO HMV Soluciones` +
-        `&body=Hola, te comparto la tarjeta digital de Luis Arturo Munguía Valdés, CEO de HMV Soluciones:%0A${url}`;
+        `mailto:?subject=Tarjeta de Contacto — CSO HMV Soluciones` +
+        `&body=Hola, te comparto la tarjeta digital de Jesus Alberto Hernández Plata, CSO de HMV Soluciones:%0A${url}`;
     return false;
 }
 
@@ -56,12 +56,12 @@ function guardarContacto() {
     const vcard = [
         'BEGIN:VCARD',
         'VERSION:3.0',
-        'FN:Luis Arturo Munguía Valdés',
-        'N:Munguía Valdés;Luis Arturo;;;',
-        'TITLE:C E O',
+        'FN:Jesus Alberto Hernández Plata',
+        'N:Hernández Plata;Jesus Alberto;;;',
+        'TITLE:C S O',
         'ORG:HMV Soluciones',
-        'TEL;TYPE=CELL,VOICE:+525519166477',
-        'EMAIL;TYPE=WORK:luis.munguia@hmvsoluciones.com',
+        'TEL;TYPE=CELL,VOICE:4421265644',
+        'EMAIL;TYPE=WORK:alberto.plata@hmvsoluciones.com',
         'EMAIL;TYPE=WORK:hmv.soluciones@gmail.com',
         'URL:https://hmvsoluciones.com',
         'ADR;TYPE=WORK:;;CDMX;Michoacán;;Mexico',
@@ -72,7 +72,7 @@ function guardarContacto() {
     const blob = new Blob([vcard], { type: 'text/vcard' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = 'Luis_Arturo_Munguia_CEO_HMV.vcf';
+    a.download = 'Jesus_Alberto_Hernandez_CSO_HMV.vcf';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);

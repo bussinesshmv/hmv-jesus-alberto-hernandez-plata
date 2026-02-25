@@ -1,9 +1,9 @@
 {
-    "name": "HMV Soluciones - Luis Arturo Munguía Valdés",
-    "short_name": "HMV Luis Arturo Munguia",
+    "name": "HMV Soluciones - Jesus Alberto Hernández Plata",
+    "short_name": "HMV Jesus Alberto",
     "description": "Tarjeta digital oficial de HMV Soluciones - Transformación Digital y Software a Medida.",
-    "start_url": "/hmv-luis-arturo-munguia/index.html",
-    "scope": "/hmv-luis-arturo-munguia/",
+    "start_url": "/hmv-jesus-alberto-hernandez-plata/index.html",
+    "scope": "/hmv-jesus-alberto-hernandez-plata/",
     "display": "standalone",
     "background_color": "#050505",
     "theme_color": "#c9e27e",
